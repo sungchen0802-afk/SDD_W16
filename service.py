@@ -127,6 +127,7 @@ def polish_autobiography(
     message = f"改寫完成，共 {rewritten_count} 字。"
     if rewritten_count > original_count * LENGTH_WARNING_RATIO:
         message += "改寫後比原文長很多，請確認內容。"
+    message += "送出前請再自己讀一遍。"
 
     return PolishResult(
         message=message,
