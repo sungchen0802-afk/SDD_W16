@@ -16,6 +16,7 @@ def create_app() -> gr.Blocks:
     """建立 Gradio 介面。"""
     with gr.Blocks(title="AI 自傳修飾小幫手") as demo:
         gr.Markdown("# AI 自傳修飾小幫手")
+        gr.Markdown("使用說明：貼上 50–800 字的自傳或申請動機，選擇語氣後點擊「開始改寫」。")
 
         text_input = gr.Textbox(
             label="自傳或申請動機原文",
