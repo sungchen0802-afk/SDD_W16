@@ -1,6 +1,6 @@
 """設定層：集中管理系統常數，不包含任何邏輯。"""
 
-TONES = ["正式", "親切"]
+TONES = ["正式", "親切", "簡潔"]
 MIN_LENGTH = 50
 MAX_LENGTH = 800
 MAX_SUGGESTIONS = 3
